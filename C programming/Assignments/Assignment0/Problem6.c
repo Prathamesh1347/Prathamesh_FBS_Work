@@ -1,10 +1,15 @@
 // 6. Write a C program to find the square and cube of a given number. 
-// 6. Write a C program to find the square and cube of a given number. 
-// 7. Write a C program to convert given minutes into hours and remaining minutes. 
-// 8. Write a C program to input the length and width of a rectangle and find its perimeter. 
-// 9. Write a C program to input the base and height of a triangle and calculate its area. 
-// 10. Write a C program to input marks of five subjects, find the total marks, and calculate 
-// the percentage.
+
+#include<stdio.h>
+void main(){
+    int n = 2;
+    int square = n*n;
+    int cube = n*n*n;
+    printf("The Square: %d\n",square);
+    printf("The  Cube : %d",cube);
+}
+ 
+
 
 // 1.Create a GitHub Account 
 // 1. Go to https://github.com 

@@ -18,20 +18,20 @@ void main(){
         printf("\n");
     }
         printf("Enter the value: \n");
-    int n;
-    scanf("%d", &n);
-    // printf("%d",n);
+    // int n;
+    // scanf("%d", &n);
+    // // printf("%d",n);
 
 
-    for(int row =1; row <=n; row++){
-        for(int col =1; col <=n; col++){
-            if(row==1||col==1||row==n||col==n){
+    // for(int row =1; row <=n; row++){
+    //     for(int col =1; col <=n; col++){
+    //         if(row==1||col==1||row==n||col==n){
                 
-                printf("* ");
-            }else{
-                printf("  ");
-            }
-        }
-        printf("\n");
-    }
+    //             printf("* ");
+    //         }else{
+    //             printf("  ");
+    //         }
+    //     }
+    //     printf("\n");
+    // }
 }
