@@ -16,4 +16,4 @@ int main(){
     first=n;
     printf("%d",first+last);
     return 0;
-}
+}cd
